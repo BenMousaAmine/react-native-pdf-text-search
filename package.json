@@ -1,0 +1,30 @@
+{
+  "name": "react-native-pdf-text-search",
+  "version": "0.1.0",
+  "description": "Full-text search inside PDF files for React Native, with per-match page and range info. Native on iOS (PDFKit) and Android (PdfBox-Android).",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "files": [
+    "src",
+    "android/src",
+    "android/build.gradle",
+    "ios",
+    "react-native-pdf-text-search.podspec",
+    "README.md"
+  ],
+  "keywords": [
+    "react-native",
+    "pdf",
+    "search",
+    "text-search",
+    "pdfkit",
+    "pdfbox",
+    "ios",
+    "android"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}
