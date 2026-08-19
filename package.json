@@ -26,5 +26,14 @@
   "peerDependencies": {
     "react": "*",
     "react-native": "*"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BenMousaAmine/react-native-pdf-text-search.git"
+  },
+  "homepage": "https://github.com/BenMousaAmine/react-native-pdf-text-search#readme",
+  "bugs": {
+    "url": "https://github.com/BenMousaAmine/react-native-pdf-text-search/issues"
+  },
+  "author": "Amine Ben Moussa"
 }

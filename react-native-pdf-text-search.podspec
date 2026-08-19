@@ -8,9 +8,9 @@ Pod::Spec.new do |s|
   s.summary      = package['description']
   s.license      = package['license']
   s.authors      = { 'Amine Ben Moussa' => 'amine.benmoussa1994@gmail.com' }
-  s.homepage     = 'https://github.com/'
+  s.homepage     = 'https://github.com/BenMousaAmine/react-native-pdf-text-search'
   s.platforms    = { :ios => '13.0' }
-  s.source       = { :git => '', :tag => "v#{s.version}" }
+  s.source       = { :git => 'https://github.com/BenMousaAmine/react-native-pdf-text-search.git', :tag => "v#{s.version}" }
 
   s.source_files = 'ios/**/*.{h,m,mm,swift}'
 
