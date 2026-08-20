@@ -1,0 +1,3 @@
+module RectMathLib {
+    header "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLib.build/include/RectMathLib-Swift.h"
+}

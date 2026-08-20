@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibTests.build/primary.swiftdeps"
+  },
+  "/Users/amine/Projects/react-native-pdf-text-search/ios/Tests/RectMathTests.swift": {
+    "dependencies": "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibTests.build/RectMathTests.d",
+    "object": "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibTests.build/RectMathTests.swift.o",
+    "swiftmodule": "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibTests.build/RectMathTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibTests.build/RectMathTests.swiftdeps",
+    "diagnostics": "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibTests.build/RectMathTests.dia"
+  }
+}

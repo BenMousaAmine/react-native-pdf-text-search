@@ -94,7 +94,7 @@ public class PDFSearchModule extends ReactContextBaseJavaModule {
                             if (to > positions.size()) {
                                 to = positions.size();
                             }
-                            if (wholeWord && !isWholeWord(pageText, from, to)) {
+                            if (wholeWord && !RectMath.isWholeWord(pageText, from, to)) {
                                 from = from + 1;
                                 continue;
                             }
@@ -122,91 +122,40 @@ public class PDFSearchModule extends ReactContextBaseJavaModule {
         }).start();
     }
 
-    private static boolean isWholeWord(String text, int from, int to) {
-        if (from > 0 && Character.isLetterOrDigit(text.charAt(from - 1))) {
-            return false;
-        }
-        return to >= text.length() || !Character.isLetterOrDigit(text.charAt(to));
-    }
-
     private WritableArray buildNormalizedRects(List<TextPosition> positions, PDPage page) {
         WritableArray rects = Arguments.createArray();
 
         PDRectangle mediaBox = page.getMediaBox();
-        int rotation = ((page.getRotation() % 360) + 360) % 360;
-        boolean swapped = rotation == 90 || rotation == 270;
-        float pageWidth = swapped ? mediaBox.getHeight() : mediaBox.getWidth();
-        float pageHeight = swapped ? mediaBox.getWidth() : mediaBox.getHeight();
-        if (pageWidth <= 0 || pageHeight <= 0) {
-            return rects;
-        }
+        int rotation = page.getRotation();
+        float pageWidth = RectMath.pageWidth(mediaBox.getWidth(), mediaBox.getHeight(), rotation);
+        float pageHeight = RectMath.pageHeight(mediaBox.getWidth(), mediaBox.getHeight(), rotation);
 
-        List<TextPosition> line = new ArrayList<>();
-        float lineY = Float.NaN;
-
+        List<RectMath.Glyph> glyphs = new ArrayList<>();
         for (TextPosition position : positions) {
             if (position == null) {
+                glyphs.add(null);
                 continue;
             }
-            float y = position.getYDirAdj();
-            float height = position.getHeightDir();
-            if (!line.isEmpty() && Math.abs(y - lineY) > Math.max(height, 1f) / 2f) {
-                pushRect(rects, line, pageWidth, pageHeight);
-                line = new ArrayList<>();
-            }
-            if (line.isEmpty()) {
-                lineY = y;
-            }
-            line.add(position);
+            glyphs.add(new RectMath.Glyph(
+                    position.getXDirAdj(),
+                    position.getYDirAdj(),
+                    position.getWidthDirAdj(),
+                    position.getHeightDir()));
         }
-        pushRect(rects, line, pageWidth, pageHeight);
+
+        for (List<RectMath.Glyph> line : RectMath.groupByLine(glyphs)) {
+            RectMath.Rect rect = RectMath.normalize(line, pageWidth, pageHeight);
+            if (rect == null) {
+                continue;
+            }
+            WritableMap map = Arguments.createMap();
+            map.putDouble("x", rect.x);
+            map.putDouble("y", rect.y);
+            map.putDouble("width", rect.width);
+            map.putDouble("height", rect.height);
+            rects.pushMap(map);
+        }
 
         return rects;
-    }
-
-    private void pushRect(
-            WritableArray rects,
-            List<TextPosition> line,
-            float pageWidth,
-            float pageHeight) {
-        if (line.isEmpty()) {
-            return;
-        }
-
-        float minX = Float.MAX_VALUE;
-        float minY = Float.MAX_VALUE;
-        float maxX = -Float.MAX_VALUE;
-        float maxY = -Float.MAX_VALUE;
-
-        for (TextPosition position : line) {
-            float x = position.getXDirAdj();
-            float y = position.getYDirAdj();
-            float h = position.getHeightDir();
-            float w = position.getWidthDirAdj();
-
-            minX = Math.min(minX, x);
-            minY = Math.min(minY, y - h);
-            maxX = Math.max(maxX, x + w);
-            maxY = Math.max(maxY, y);
-        }
-
-        float x = minX / pageWidth;
-        float y = minY / pageHeight;
-        float w = (maxX - minX) / pageWidth;
-        float h = (maxY - minY) / pageHeight;
-
-        WritableMap map = Arguments.createMap();
-        map.putDouble("x", clamp01(x));
-        map.putDouble("y", clamp01(y));
-        map.putDouble("width", clamp01(w));
-        map.putDouble("height", clamp01(h));
-        rects.pushMap(map);
-    }
-
-    private static float clamp01(float value) {
-        if (Float.isNaN(value)) {
-            return 0f;
-        }
-        return Math.max(0f, Math.min(1f, value));
     }
 }

@@ -1,0 +1,6 @@
+__tests__/
+ios/Tests/
+Package.swift
+babel.config.js
+.build/
+coverage/

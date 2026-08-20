@@ -6,9 +6,10 @@
   "types": "src/index.d.ts",
   "files": [
     "src",
-    "android/src",
+    "android/src/main",
     "android/build.gradle",
-    "ios",
+    "ios/*.swift",
+    "ios/*.m",
     "react-native-pdf-text-search.podspec",
     "README.md"
   ],
@@ -35,5 +36,15 @@
   "bugs": {
     "url": "https://github.com/BenMousaAmine/react-native-pdf-text-search/issues"
   },
-  "author": "Amine Ben Moussa"
+  "author": "Amine Ben Moussa",
+  "devDependencies": {
+    "@babel/core": "^7.29.7",
+    "@babel/preset-env": "^7.29.7",
+    "@types/jest": "^30.0.0",
+    "babel-jest": "^30.4.1",
+    "jest": "^30.4.2"
+  },
+  "scripts": {
+    "test": "jest"
+  }
 }

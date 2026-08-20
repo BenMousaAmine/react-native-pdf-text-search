@@ -1,0 +1,602 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.xctest/Contents/MacOS/RectMathLibPackageTests",
+      "packagePath" : "/Users/amine/Projects/react-native-pdf-text-search",
+      "productName" : "RectMathLibPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.RectMathLib-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLib.build/sources",
+      "importPath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/ios/RectMath.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLib.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "RectMathLib",
+      "moduleOutputPath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/Modules/RectMathLib.swiftmodule",
+      "objects" : [
+        "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLib.build/RectMath.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx12.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j16",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLib.build/include/RectMathLib-Swift.h",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "react_native_pdf_text_search"
+      ],
+      "outputFileMapPath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLib.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLib.build/RectMath.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/Modules/RectMathLib.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/amine/Projects/react-native-pdf-text-search/ios/RectMath.swift"
+      ],
+      "tempsPath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLib.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.RectMathLibPackageTests-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.build/sources",
+      "importPath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/Modules/RectMathLibTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "RectMathLibPackageTests",
+      "moduleOutputPath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/Modules/RectMathLibPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx12.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j16",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.build/include/RectMathLibPackageTests-Swift.h",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "react_native_pdf_text_search"
+      ],
+      "outputFileMapPath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/Modules/RectMathLibPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.RectMathLibTests-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibTests.build/sources",
+      "importPath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/ios/Tests/RectMathTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/Modules/RectMathLib.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "RectMathLibTests",
+      "moduleOutputPath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/Modules/RectMathLibTests.swiftmodule",
+      "objects" : [
+        "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibTests.build/RectMathTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j16",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "react_native_pdf_text_search"
+      ],
+      "outputFileMapPath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibTests.build/RectMathTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/Modules/RectMathLibTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/amine/Projects/react-native-pdf-text-search/ios/Tests/RectMathTests.swift"
+      ],
+      "tempsPath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "RectMathLib" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "RectMathLib",
+      "-package-name",
+      "react_native_pdf_text_search",
+      "-c",
+      "/Users/amine/Projects/react-native-pdf-text-search/ios/RectMath.swift",
+      "-I",
+      "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx12.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j16",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLib.build/include/RectMathLib-Swift.h",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "react_native_pdf_text_search",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "RectMathLibPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "RectMathLibPackageTests",
+      "-package-name",
+      "react_native_pdf_text_search",
+      "-c",
+      "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx12.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j16",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.build/include/RectMathLibPackageTests-Swift.h",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "react_native_pdf_text_search",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "RectMathLibTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "RectMathLibTests",
+      "-package-name",
+      "react_native_pdf_text_search",
+      "-c",
+      "/Users/amine/Projects/react-native-pdf-text-search/ios/Tests/RectMathTests.swift",
+      "-I",
+      "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j16",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "react_native_pdf_text_search",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "RectMathLib" : [
+
+    ],
+    "RectMathLibPackageTests" : [
+      "RectMathLibTests",
+      "RectMathLib"
+    ],
+    "RectMathLibTests" : [
+      "RectMathLib"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLib.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/ios/RectMath.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLib.build/sources"
+    },
+    "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.build/sources"
+    },
+    "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLib.build/RectMath.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibTests.build/RectMathTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amine/Projects/react-native-pdf-text-search/ios/Tests/RectMathTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/RectMathLibTests.build/sources"
+    },
+    "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/amine/Projects/react-native-pdf-text-search/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}
