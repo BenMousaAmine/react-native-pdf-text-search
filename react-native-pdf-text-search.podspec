@@ -12,7 +12,8 @@ Pod::Spec.new do |s|
   s.platforms    = { :ios => '13.0' }
   s.source       = { :git => 'https://github.com/BenMousaAmine/react-native-pdf-text-search.git', :tag => "v#{s.version}" }
 
-  s.source_files = 'ios/**/*.{h,m,mm,swift}'
+  s.source_files = 'ios/*.{h,m,mm,swift}'
+  s.exclude_files = 'ios/Tests/**/*'
 
   s.dependency 'React-Core'
 end
