@@ -1,6 +1,6 @@
 {
   "name": "react-native-pdf-text-search",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Full-text search inside PDFs for React Native, returning normalized match rectangles you can draw as highlights. Native on iOS (PDFKit) and Android (PdfBox-Android).",
   "main": "src/index.js",
   "types": "src/index.d.ts",
