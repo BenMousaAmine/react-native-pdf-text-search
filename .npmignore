@@ -1,6 +1,9 @@
-__tests__/
-ios/Tests/
-Package.swift
-babel.config.js
 .build/
+Package.swift
+__mocks__/
+__tests__/
+babel.config.js
 coverage/
+ios/Tests/
+node_modules/
+package-lock.json
